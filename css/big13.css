@@ -1,0 +1,41 @@
+/* Shared by the two product pages only. The consent script sets inline styles. */
+.hero a:focus-visible, .nav a:focus-visible, .actions a:focus-visible {
+  outline: 3px solid #218368;
+  outline-offset: 4px;
+}
+@media (max-width: 760px) {
+  .nav { flex-wrap: wrap; gap: 8px; padding: 14px 0; }
+  .nav-links, .nav-actions {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 4px 12px;
+  }
+  .nav a:not(.brand) { display: inline-flex; align-items: center; min-height: 44px; }
+  .nav .nav-actions .top-cta { display: none; }
+  .hero { padding: 26px 0 40px; }
+  .hero h1 { font-size: clamp(2.25rem, 11vw, 3.5rem); margin-bottom: 18px; }
+  .lead { font-size: 1rem; line-height: 1.5; }
+  .hero-buttons, .actions { margin-top: 18px; gap: 8px; }
+  .hero-buttons .button, .actions a { width: 100%; }
+  .hero .microcopy { margin-top: 12px; }
+  body:has(> aside[role="dialog"]) { display: flex; flex-direction: column; }
+  body > aside[role="dialog"] {
+    position: static !important;
+    order: -1;
+    align-self: center;
+    flex-direction: column;
+    align-items: stretch !important;
+    gap: 8px !important;
+    padding: 12px !important;
+    width: calc(100% - 24px);
+    margin: 12px auto 0;
+  }
+  aside[role="dialog"] > div:last-child { display: flex; gap: 8px; }
+  aside[role="dialog"] button { flex: 1; min-height: 44px; margin: 0 !important; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .offer, .button { transition: none; }
+}
