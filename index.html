@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Dito Labs | NexEvo, documentación de enfermería</title>
+  <title>Dito Labs | NexEvo: borradores de evolución para enfermería</title>
   <meta name="description" content="Dito Labs, startup de Santiago de Chile, crea NexEvo: borradores de evolución clínica para enfermería a partir de notas de voz o texto, revisados por el profesional.">
   <link rel="canonical" href="https://ditolabs.tech/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_CL">
   <meta property="og:site_name" content="Dito Labs">
-  <meta property="og:title" content="Dito Labs | NexEvo, documentación de enfermería">
+  <meta property="og:title" content="Dito Labs | NexEvo: borradores de evolución para enfermería">
   <meta property="og:description" content="Dito Labs, startup de Santiago de Chile, crea NexEvo: borradores de evolución clínica para enfermería a partir de notas de voz o texto, revisados por el profesional.">
   <meta property="og:url" content="https://ditolabs.tech/">
   <meta property="og:image" content="https://ditolabs.tech/assets/og-image.png">
@@ -65,68 +65,203 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/home.css">
-  <link rel="stylesheet" href="/css/big13.css">
+  <link rel="preload" as="image" href="img/web/notas-turno.webp">
+  <link rel="stylesheet" href="/css/site-v2.css?v=20261215">
 </head>
 <body>
-  <nav class="shell nav" aria-label="Navegación principal">
-    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">D</span><span>Dito Labs</span></a>
-    <div class="nav-links"><a href="nexevo.html">NexEvo</a><a href="#quienes-somos">Quiénes somos</a><a href="mailto:contacto@ditolabs.tech">Contacto</a></div>
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="topbar">
+  <nav class="wrap nav" aria-label="Navegación principal">
+    <a class="brand" href="/"><span class="mark" aria-hidden="true">D</span>Dito Labs</a>
+    <div class="nav-links">
+      <a href="#producto">NexEvo</a><a href="#demo">Demo</a><a href="#privacidad">Privacidad</a><a href="#fundador">Fundador</a><a href="#trayectoria">Trayectoria</a>
+    </div>
+    <a class="btn btn-sm" data-track="nav_play" href="https://play.google.com/store/apps/details?id=com.ditolabs.nexevo&amp;hl=es_CL">Google Play</a>
   </nav>
-  <main>
-    <section class="shell hero">
-      <p class="eyebrow"><span class="dot"></span> NexEvo · Enfermería en Chile</p>
-      <h1>Menos tiempo escribiendo.<br><em>Más tiempo cuidando.</em></h1>
-      <p class="lead">Dicta o escribe tus notas del turno. NexEvo las organiza en un borrador de evolución de enfermería que tú revisas, corriges y validas.</p>
-      <div class="actions">
-        <a href="https://play.google.com/store/apps/details?id=com.ditolabs.nexevo">Descargar en Google Play</a>
-        <a href="nexevo.html#ejemplo">Ver ejemplo ficticio →</a>
-      </div>
-      <p class="hero-note">Gratis y sin límite de evoluciones en Android.</p>
-      <p>Creado en Chile por <a href="#quienes-somos">Diego Ulloa González</a>, enfermero con cinco años de experiencia clínica.</p>
-    </section>
+</header>
 
-    <section class="shell offerings" aria-label="Productos de Dito Labs">
-      <div class="offer-grid">
-        <a class="offer offer-nexevo" href="nexevo.html">
-          <span class="offer-kicker">Producto principal · Disponible en Google Play</span>
-          <h2>NexEvo: de la nota del turno al borrador de evolución.</h2>
-          <p>Organiza las notas por paciente. Elige SOAPIE, por sistemas o narrativa para la evolución, o SBAR para la entrega de turno. Herramienta de apoyo a la documentación, no un dispositivo médico. Hoy es gratis y sin límite de evoluciones.</p>
-          <div class="nexevo-grid" aria-hidden="true"></div>
-          <span class="offer-arrow">Conocer NexEvo <span class="circle">→</span></span>
-        </a>
-        <div class="offer offer-services">
-          <span class="offer-kicker">En desarrollo</span>
-          <h2>FarmaCheck</h2>
-          <p>Herramienta de consulta sobre medicamentos pensada para el trabajo de enfermería. Está en etapa de desarrollo y aún no está disponible.</p>
+<main id="main">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="pulse"></span>NexEvo · disponible en Google Play</p>
+        <h1>Menos tiempo escribiendo.<br><span>Más tiempo cuidando.</span></h1>
+        <p class="lead">NexEvo convierte las notas que dictas durante el turno en un borrador de evolución de enfermería. Tú lo revisas, lo corriges y lo validas.</p>
+        <div class="cta-row">
+          <a class="btn" data-track="hero_play" href="https://play.google.com/store/apps/details?id=com.ditolabs.nexevo&amp;hl=es_CL">Descargar en Google Play</a>
+          <a class="btn btn-ghost" href="#demo">Probar la demo →</a>
         </div>
+        <ul class="facts" aria-label="Datos clave">
+          <li><b>Android</b> publicada</li>
+          <li><b>Gratis</b> sin límite de evoluciones</li>
+          <li><b>Sin cuentas</b> ni registro</li>
+        </ul>
       </div>
-    </section>
-
-    <section class="bridge" id="quienes-somos">
-      <div class="shell bridge-inner">
-        <p class="kicker">Quiénes somos</p>
-        <div><h2>Software clínico hecho desde el turno real.</h2><p>Dito Labs SpA es una startup chilena fundada en 2026 en Santiago por Diego Ulloa González, Enfermero Universitario (Universidad Andrés Bello) con 5 años de experiencia clínica. Creamos herramientas diseñadas para reducir el tiempo de documentación de enfermería, dejando siempre la revisión y la decisión en manos del profesional.</p><p><a href="https://www.linkedin.com/in/diegoulloagonzalez">LinkedIn de Diego</a> · <a href="mailto:contacto@ditolabs.tech">contacto@ditolabs.tech</a></p></div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="phone phone-back"><img src="img/web/trayectoria.webp" alt="" width="472" height="1024" loading="lazy"></div>
+        <div class="phone phone-front"><img src="img/web/notas-turno.webp" alt="" width="472" height="1024" fetchpriority="high"></div>
+        <div class="float-chip chip-a"><span class="dot"></span>Nota dictada · 17:50</div>
+        <div class="float-chip chip-b">Borrador listo para revisar</div>
       </div>
-    </section>
+    </div>
+    <p class="wrap disclaimer">Herramienta de apoyo a la documentación de enfermería. No es un dispositivo médico ni toma decisiones clínicas. Capturas en modo capacitación, con datos ficticios.</p>
+  </section>
 
-    <section class="shell principles">
-      <div class="principle"><span>01</span><h3>El profesional decide</h3><p>Cada resultado es un borrador que la enfermera o el enfermero revisa y valida.</p></div>
-      <div class="principle"><span>02</span><h3>Privacidad primero</h3><p>La app busca identificadores en el teléfono. El filtro puede fallar. Revisa el texto antes de enviarlo para generar el borrador.</p></div>
-      <div class="principle"><span>03</span><h3>Validar con usuarios</h3><p>Queremos entrevistar a profesionales y medir cuánto tarda una evolución con y sin NexEvo.</p></div>
-    </section>
+  <!-- PROBLEMA -->
+  <section class="section problem" id="problema">
+    <div class="wrap">
+      <p class="kicker">El problema</p>
+      <h2 class="reveal">El turno no se detiene para que alguien escriba.</h2>
+      <div class="problem-grid">
+        <article class="reveal"><span class="num">01</span><h3>Notas dispersas</h3><p>Signos vitales, cambios y pendientes se anotan en papel, en el bolsillo o de memoria, paciente por paciente.</p></article>
+        <article class="reveal"><span class="num">02</span><h3>Todo al final</h3><p>La evolución se redacta cuando el turno termina, con cansancio y contra el reloj.</p></article>
+        <article class="reveal"><span class="num">03</span><h3>Lo mismo, varias veces</h3><p>La misma información se reescribe para la evolución, la entrega de turno y el resumen.</p></article>
+      </div>
+      <p class="note-line reveal">Esto lo describimos desde la experiencia de turno del fundador. Medir cuánto tiempo toma realmente es parte de nuestra próxima etapa.</p>
+    </div>
+  </section>
 
-    <section class="bottom">
-      <div class="shell bottom-inner">
-        <h2>¿Eres enfermera o enfermero, o representas a un servicio clínico? Conversemos.</h2>
-        <div class="actions">
-          <a href="mailto:contacto@ditolabs.tech?subject=Prueba%20institucional%20de%20NexEvo">Conversar sobre una prueba institucional</a>
-          <a href="https://play.google.com/store/apps/details?id=com.ditolabs.nexevo&amp;hl=es_CL">Descargar NexEvo →</a>
+  <!-- PRODUCTO EN ACCIÓN -->
+  <section class="section product" id="producto">
+    <div class="wrap">
+      <p class="kicker">NexEvo en acción</p>
+      <h2 class="reveal">De la nota del turno al borrador, en tres pasos.</h2>
+      <div class="steps">
+        <figure class="step reveal">
+          <div class="phone phone-sm"><img src="img/web/escuchando-nota.webp" alt="Pantalla de NexEvo dictando una nota clínica" width="472" height="1024" loading="lazy"></div>
+          <figcaption><span>1</span><b>Dicta o escribe</b>Cada nota queda en la cama correcta, con su hora.</figcaption>
+        </figure>
+        <figure class="step reveal">
+          <div class="phone phone-sm"><img src="img/web/cama-22b.webp" alt="Trayectoria del turno de una cama, con notas ordenadas por hora" width="472" height="1024" loading="lazy"></div>
+          <figcaption><span>2</span><b>Ordena el turno</b>La trayectoria muestra todo lo registrado por paciente.</figcaption>
+        </figure>
+        <figure class="step reveal">
+          <div class="phone phone-sm"><img src="img/web/asistente-valoracion.webp" alt="Guía de valoración de NexEvo con puntos clave para el registro" width="472" height="1024" loading="lazy"></div>
+          <figcaption><span>3</span><b>Valora sin olvidar nada</b>Una guía con los puntos clave antes de generar el borrador.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEMO -->
+  <section class="section demo-sec" id="demo">
+    <div class="wrap demo-grid">
+      <div class="demo-copy">
+        <p class="kicker">Demo interactiva</p>
+        <h2>Pruébalo sin instalar nada.</h2>
+        <p>Un turno ficticio de ejemplo. Nada de lo que hagas aquí se envía a ningún servidor ni a un servicio de IA: los borradores están escritos de antemano.</p>
+        <ol class="demo-tabs" role="tablist" aria-label="Pasos de la demo">
+          <li><button role="tab" data-step="0" aria-selected="true">Capturar notas</button></li>
+          <li><button role="tab" data-step="1" aria-selected="false">Elegir formato</button></li>
+          <li><button role="tab" data-step="2" aria-selected="false">Ver lo que se envía</button></li>
+          <li><button role="tab" data-step="3" aria-selected="false">Revisar el borrador</button></li>
+          <li><button role="tab" data-step="4" aria-selected="false">Entrega de turno</button></li>
+        </ol>
+      </div>
+      <div class="demo-device">
+        <div class="phone phone-live">
+          <div class="app" id="app" role="tabpanel" aria-live="polite"></div>
         </div>
+        <p class="demo-foot">Ejemplo ficticio · Cama 8 · UPC</p>
       </div>
-    </section>
-  </main>
-  <footer class="shell footer"><span>© 2026 Dito Labs SpA · Santiago, Chile</span><span><a href="politica-privacidad.html">Privacidad</a> · <a href="terminos-condiciones.html">Términos</a> · NexEvo: <a href="nexevo-privacidad.html">Privacidad</a> · <a href="nexevo-terminos.html">Términos</a></span></footer>
+    </div>
+  </section>
+
+  <!-- DIFERENCIACIÓN -->
+  <section class="section diff" id="diferencia">
+    <div class="wrap">
+      <p class="kicker">Por qué NexEvo</p>
+      <h2 class="reveal">Hecho para cómo se trabaja en un turno, no para una demo.</h2>
+      <div class="diff-grid">
+        <div class="reveal"><h3>Notas por paciente y por hora</h3><p>Cada registro queda en su cama con la hora real, y arma la trayectoria del turno.</p></div>
+        <div class="reveal"><h3>Formatos de enfermería</h3><p>SOAPIE, por sistemas, narrativa o tu propia plantilla.</p></div>
+        <div class="reveal"><h3>Recepción y cierre en UPC</h3><p>Dos evoluciones en el mismo turno para pacientes críticos.</p></div>
+        <div class="reveal"><h3>Entrega de turno</h3><p>Informe de entrega y SBAR de todo el turno a partir de lo registrado.</p></div>
+        <div class="reveal"><h3>Guía de valoración</h3><p>Recordatorio de puntos clave (entorno, ABCDE, pendientes) para no olvidar nada al registrar.</p></div>
+        <div class="reveal"><h3>Notas sin asignar</h3><p>Si dictas sin elegir cama, la app sugiere a qué paciente corresponde y tú confirmas.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRIVACIDAD -->
+  <section class="section privacy" id="privacidad">
+    <div class="wrap">
+      <p class="kicker">Privacidad y seguridad</p>
+      <h2 class="reveal">Diseñado para enviar lo mínimo y guardar lo justo.</h2>
+      <ol class="flow reveal" aria-label="Recorrido de la información">
+        <li><b>En tu teléfono</b>Las notas se guardan cifradas (AES-GCM) solo en el equipo. La app se bloquea con el desbloqueo del teléfono.</li>
+        <li><b>Filtro</b>Antes de enviar, la app busca y reemplaza RUT, teléfonos, correos, fichas y nombres.</li>
+        <li><b>Vista previa</b>Ves el texto exacto que saldrá del teléfono y decides si enviarlo.</li>
+        <li><b>Borrador</b>El texto filtrado se procesa con un servicio de IA para armar el borrador. El servidor intermediario no guarda el contenido.</li>
+        <li><b>Borrado</b>Todo se elimina solo a las 36 horas, o cuando quieras desde Ajustes.</li>
+      </ol>
+      <div class="limits reveal">
+        <h3>Límites que decimos en voz alta</h3>
+        <p>El filtro ayuda, pero no es infalible: por eso siempre ves el texto antes de enviarlo. No hay base de datos de pacientes en la nube ni cuentas de usuario. Trabajamos en la adecuación a la Ley N° 21.719 (protección de datos personales) y la Ley N° 20.584 (derechos y deberes de los pacientes). <a href="nexevo-privacidad.html">Leer la política de privacidad</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FUNDADOR -->
+  <section class="section founder" id="fundador">
+    <div class="wrap founder-grid">
+      <div class="founder-photo reveal" aria-hidden="true"><span>DU</span></div>
+      <div class="reveal">
+        <p class="kicker">Quién está detrás</p>
+        <h2>Un enfermero que construye la herramienta que necesitaba.</h2>
+        <p>Dito Labs SpA nace en 2026 en Santiago de Chile. La fundó Diego Ulloa González, Enfermero Universitario de la Universidad Andrés Bello, con cinco años de experiencia clínica, la mayor parte en servicios de medicina.</p>
+        <p>Diego diseña y desarrolla NexEvo él mismo, a partir de lo que vio en el turno: la documentación es importante, pero compite con el tiempo junto al paciente.</p>
+        <p class="links"><a href="https://www.linkedin.com/in/diegoulloagonzalez">LinkedIn</a> · <a href="mailto:contacto@ditolabs.tech">contacto@ditolabs.tech</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRAYECTORIA -->
+  <section class="section track" id="trayectoria">
+    <div class="wrap">
+      <p class="kicker">Trayectoria</p>
+      <h2 class="reveal">Dónde estamos, qué queremos probar y hacia dónde vamos.</h2>
+      <div class="track-grid">
+        <div class="col reveal"><h3><span class="tag tag-done">Logrado</span></h3>
+          <ul><li>Dito Labs SpA constituida en 2026, Santiago.</li><li>NexEvo publicada en Google Play (Android).</li><li>Formatos SOAPIE, por sistemas, narrativa, plantilla propia y SBAR.</li><li>Política de Privacidad y Términos de Uso v3 publicados.</li></ul></div>
+        <div class="col reveal"><h3><span class="tag tag-hyp">Hipótesis por validar</span></h3>
+          <ul><li>NexEvo puede reducir de forma importante el tiempo de cada evolución. Aún no está medido.</li><li>El borrador estructurado mejora la calidad y la continuidad del registro.</li></ul></div>
+        <div class="col reveal"><h3><span class="tag tag-goal">Próximos objetivos</span></h3>
+          <ul><li>Medir el tiempo por evolución con y sin NexEvo.</li><li>Entrevistas con enfermeras y enfermeros de distintos servicios.</li><li>Versión iOS.</li><li>Pruebas con instituciones de salud.</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VISIÓN -->
+  <section class="section vision">
+    <div class="wrap">
+      <p class="kicker">Visión</p>
+      <h2 class="reveal">Empezamos por la enfermera en su turno. Seguimos con las instituciones y la región.</h2>
+      <ol class="road reveal">
+        <li><b>Hoy</b>App Android para profesionales, gratuita.</li>
+        <li><b>Siguiente</b>iOS y validación con usuarios reales.</li>
+        <li><b>Instituciones</b>Integración con fichas clínicas electrónicas mediante HL7 FHIR.</li>
+        <li><b>Latinoamérica</b>Llevar NexEvo a otros países de la región.</li>
+      </ol>
+      <div class="farma reveal"><span class="tag tag-goal">En desarrollo</span> <b>FarmaCheck</b> · herramienta de consulta sobre medicamentos pensada para el trabajo de enfermería. Aún no está disponible.</div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section class="section contact" id="contacto">
+    <div class="wrap contact-grid">
+      <div><h2>¿Eres enfermera o enfermero?</h2><p>Descarga NexEvo y pruébala con un caso de práctica.</p><a class="btn" data-track="contact_play" href="https://play.google.com/store/apps/details?id=com.ditolabs.nexevo&amp;hl=es_CL">Descargar en Google Play</a></div>
+      <div><h2>¿Representas a una institución?</h2><p>Conversemos sobre una prueba de NexEvo en tu servicio.</p><a class="btn btn-light" data-track="contact_institucion" href="mailto:contacto@ditolabs.tech?subject=Prueba%20de%20NexEvo%20en%20mi%20instituci%C3%B3n">Escribir a contacto@ditolabs.tech</a></div>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap footer">
+  <span>© 2026 Dito Labs SpA · Santiago, Chile</span>
+  <span><a href="nexevo.html">NexEvo</a> · <a href="politica-privacidad.html">Privacidad</a> · <a href="terminos-condiciones.html">Términos</a> · NexEvo: <a href="nexevo-privacidad.html">Privacidad</a> · <a href="nexevo-terminos.html">Términos</a></span>
+</footer>
+<script src="/js/demo.js?v=20261215" defer></script>
 <script src="/js/analytics-consent.js" defer></script>
 </body>
 </html>
