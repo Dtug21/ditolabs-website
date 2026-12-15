@@ -21,7 +21,7 @@ Nota ponderada estimada de etapa 1: **4,81 → 5,41 / 7**. No llegamos a 5,7: el
 | Baja | «Android publicada», ahorro | «Disponible en Android» y «Ahorro de tiempo: pendiente de medir» en el hero. |
 | 1 | Estrategia de crecimiento | Sección «Cómo pensamos crecer»: 3 etapas con segmento, canales a probar (hipótesis) y condición de avance. iOS supeditado a las entrevistas. |
 | 2 | Escalabilidad | Recuadro «Hipótesis de negocio»: usuario ≠ financiador, costos a medir (IA, reintentos, soporte, incorporar un servicio), replicabilidad por formatos configurables. Sin precios. |
-| 3 | Mercado | Segmento inicial explícito (hospitalización y UPC, evolución y entrega al cierre del turno). Tarjeta «Registros dispares» con el hecho verificado de que no hay formato nacional. |
+| 3 | Mercado | Segmento inicial explícito (profesionales de unidades de pacientes hospitalizados, evolución y entrega al cierre del turno). Tarjeta «Registros dispares» con el hecho verificado de que no hay formato nacional. |
 | 4 | Impacto en Chile | Sección «Lo que queremos comprobar en Chile» con 50 entrevistas, método de medición, meta ≥50 % como meta no medida, pruebas con servicios y devolución agregada. Acceso directo desde el menú y el hero. |
 | 5 | Equipo | Línea del fundador en el hero; bloques «Lo que ya hizo» / «Lo que busca fortalecer». |
 | 7 | Tracción | «Logrado» enlaza a Google Play en vez de citar la versión de los términos; hipótesis de retención separada. |
@@ -71,6 +71,6 @@ Notas ficticias (sin cambios): 08:10, 12:30, 15:00, 17:50. Cada frase de SOAPIE,
 
 ## Lo que necesito de Diego
 1. Una cifra oficial y su fuente (año) para el segmento inicial, si la usaste en la postulación.
-2. Confirmar que el segmento inicial «hospitalización y UPC» coincide con lo declarado.
+2. Confirmar que el segmento inicial «unidades de pacientes hospitalizados» coincide con lo declarado (Diego pidió no nombrar UPC).
 3. Confirmar que nombrar a Google Gemini en la web te parece bien.
 4. Si existe, un caso real de comentario recibido que cambió el producto (para la entrevista).

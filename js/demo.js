@@ -56,7 +56,7 @@
     ]
   };
   var SBAR = [
-    'S: Cama 8, UPC. Despierto y orientado, sin dolor {08:10}.',
+    'S: Cama 8. Despierto y orientado, sin dolor {08:10}.',
     'B: nutrición enteral por SNG a 30 ml/h desde las 12:30 {12:30}.',
     'A: PA 128/76, FC 82, SatO2 96% ambiental {08:10}. Diuresis 400 ml {12:30}. Piel indemne {15:00}.',
     'R: control de glicemia a las 20:00 hrs {17:50}.'
@@ -86,7 +86,7 @@
   function render() {
     var s = state.step, h = '';
     if (s === 0) {
-      h = head('Cama 8 · UPC') + '<div class="app-body"><p class="muted">Nota ' + state.added + ' de ' + NOTES.length + ' del turno. El dictado es una simulación: no usa tu micrófono.</p>' + notesHtml(state.added, false) +
+      h = head('Cama 8') + '<div class="app-body"><p class="muted">Nota ' + state.added + ' de ' + NOTES.length + ' del turno. El dictado es una simulación: no usa tu micrófono.</p>' + notesHtml(state.added, false) +
         (state.added < NOTES.length
           ? '<button class="app-btn" data-act="add">Simular dictado de la nota de las ' + NOTES[state.added].t + '</button>'
           : '<button class="app-btn" data-go="1">Las 4 notas están listas: elegir formato</button>') +
