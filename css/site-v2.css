@@ -1,7 +1,7 @@
 /* Dito Labs · portada v2 (BIG13) */
 :root{
   --ink:#0E2233;--ink-2:#183349;--soft:#51667A;--line:#DCE5E8;--wash:#F3F7F6;
-  --mint:#9EF0C4;--mint-d:#2E8C6A;--blue:#1E3A8A;--white:#fff;
+  --mint:#9EF0C4;--mint-d:#23775A;--blue:#1E3A8A;--white:#fff;
   --r:14px;--shadow:0 30px 60px -28px rgba(14,34,51,.45);
 }
 *{box-sizing:border-box}
@@ -62,7 +62,7 @@ h1 span{color:var(--mint-d)}
 .chip-a{left:0;top:24px}
 .chip-b{right:0;bottom:70px;animation-delay:-3s;background:var(--ink);color:var(--mint);border-color:var(--ink)}
 @keyframes float{50%{transform:translateY(-8px)}}
-.disclaimer{font-size:.78rem;color:#7A8B99;margin-top:30px;padding-top:16px;border-top:1px solid var(--line)}
+.disclaimer{font-size:.78rem;color:#5B6B78;margin-top:30px;padding-top:16px;border-top:1px solid var(--line)}
 
 /* problem */
 .problem{background:var(--ink);color:#fff}
@@ -108,10 +108,10 @@ h1 span{color:var(--mint-d)}
 .chip[aria-pressed=true],.chip:hover{background:#1F3B8F;color:#fff;border-color:#1F3B8F}
 .app-btn{font:inherit;font-weight:800;background:#1F57E7;color:#fff;border:0;border-radius:10px;padding:12px;cursor:pointer;width:100%}
 .app-btn.green{background:#169B62}
-.muted{color:#7A8B99;font-size:.75rem}
+.muted{color:#5B6B78;font-size:.75rem}
 mark{background:#DDF7EA;color:#0E6B45;border-radius:4px;padding:0 3px;font-weight:700}
 .draft{white-space:pre-line;line-height:1.5;color:#23384C}
-.demo-foot{text-align:center;font-size:.78rem;color:#7A8B99;margin-top:12px}
+.demo-foot{text-align:center;font-size:.78rem;color:#5B6B78;margin-top:12px}
 
 /* diff */
 .diff-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
@@ -167,7 +167,7 @@ mark{background:#DDF7EA;color:#0E6B45;border-radius:4px;padding:0 3px;font-weigh
 .contact p{color:#B5C6D2;margin-bottom:22px}
 .contact .btn{background:#fff;color:var(--ink)}
 .contact .btn-light{background:var(--mint)}
-.footer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:28px 0;font-size:.82rem;color:#6C7E8D}
+.footer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:28px 0;font-size:.82rem;color:#5B6B78}
 
 /* reveal */
 .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
@@ -267,7 +267,7 @@ mark{background:#DDF7EA;color:#0E6B45;border-radius:4px;padding:0 3px;font-weigh
 .stages li{border:1px solid var(--line);border-radius:var(--r);padding:22px;background:#fff}
 .stages b{display:block;font-size:1.12rem;margin:12px 0 8px}
 .stages p{color:var(--soft);font-size:.92rem;margin-bottom:8px}
-.stages .cond{font-size:.85rem;color:#6C7E8D;border-top:1px dashed var(--line);padding-top:8px}
+.stages .cond{font-size:.85rem;color:#5B6B78;border-top:1px dashed var(--line);padding-top:8px}
 .biz{background:var(--wash);border-radius:var(--r);padding:22px;margin-bottom:20px}
 .biz h3{font-size:1.1rem;margin-bottom:8px}
 .biz p{color:var(--soft);max-width:900px}
@@ -288,3 +288,15 @@ mark{background:#DDF7EA;color:#0E6B45;border-radius:4px;padding:0 3px;font-weigh
   .steps .phone-sm{max-width:200px}
   .problem-grid article{padding:22px 20px}
 }
+
+/* v4: ajustes de diseño (auditoría) */
+h1{font-size:clamp(2.4rem,5.4vw,4.2rem)}
+h1,h2,h3{text-wrap:balance}
+p,li{text-wrap:pretty}
+.app-banner{font-size:.8rem}
+.muted{font-size:.8rem}
+.demo-foot{font-size:.82rem}
+.limits p,.note-line,.biz p,.goal{max-width:70ch}
+.disclaimer{color:#5B6B78}
+@media (max-width:680px){h1{font-size:2.35rem}}
+.limits p,.note-line,.biz p,.goal,.vs p,.chile-grid>div>p,.founder p{max-width:62ch}.pulse{animation:none}
