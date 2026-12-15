@@ -209,3 +209,24 @@ mark{background:#DDF7EA;color:#0E6B45;border-radius:4px;padding:0 3px;font-weigh
   *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
   .reveal{opacity:1;transform:none}
 }
+
+/* v2.1: ajustes tras revisión */
+.founder-card{margin:0;background:var(--ink);color:#fff;border-radius:18px;padding:28px;display:grid;gap:18px}
+.founder-card div{border-top:1px solid rgba(255,255,255,.14);padding-top:14px}
+.founder-card div:first-child{border-top:0;padding-top:0}
+.founder-card dt{font:500 .7rem 'DM Mono',monospace;letter-spacing:.07em;text-transform:uppercase;color:var(--mint)}
+.founder-card dd{margin:6px 0 0;font-weight:700;font-size:1.02rem}
+.vs{margin-top:40px;background:var(--wash);border-radius:var(--r);padding:28px}
+.vs h3{font-size:1.25rem;margin-bottom:14px}
+.vs ul{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:20px;color:var(--soft)}
+.vs b{color:var(--ink);display:block;margin-bottom:4px}
+.footer a,.founder .links a{display:inline-block;padding:10px 2px}
+@media (max-width:680px){
+  h1{font-size:2.35rem;margin-bottom:16px}
+  .lead{font-size:1rem;margin-bottom:20px}
+  .cta-row{gap:8px;margin-bottom:18px}
+  .cta-row .btn{padding:13px 12px;font-size:.9rem}
+  .facts{font-size:.8rem;gap:4px 14px}
+  .hero-visual{height:380px;margin-top:0}
+  .vs ul{grid-template-columns:1fr}
+}
