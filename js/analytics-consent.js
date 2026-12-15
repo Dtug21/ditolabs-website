@@ -27,14 +27,22 @@
     banner.querySelector('p').style.cssText = 'margin:.35rem 0 .55rem';
     banner.querySelector('a').style.cssText = 'color:#176e60';
     banner.querySelectorAll('button').forEach(function (button) {
-      button.style.cssText = 'border:1px solid #176e60;border-radius:7px;padding:.55rem .75rem;margin-left:.35rem;background:' + (button.dataset.choice === 'accepted' ? '#176e60;color:#fff' : '#fff;color:#176e60') + ';font:600 13px system-ui,sans-serif;cursor:pointer';
+      button.style.cssText = 'border:1px solid #176e60;border-radius:7px;padding:.55rem .75rem;margin-left:.35rem;background:' + (button.dataset.choice === 'accepted' ? '#176e60;color:#fff' : '#fff;color:#176e60') + ';font:600 13px system-ui,sans-serif;cursor:pointer;white-space:nowrap;min-height:40px';
       button.addEventListener('click', function () {
         localStorage.setItem(storageKey, button.dataset.choice);
         if (button.dataset.choice === 'accepted') loadAnalytics();
         banner.remove();
       });
     });
-    document.body.appendChild(banner);
+    if (window.matchMedia('(max-width: 680px)').matches) {
+      banner.style.cssText = 'position:relative;padding:.75rem 1rem;border-bottom:1px solid #cfd8d1;background:#F3F7F6;color:#172420;font:13px/1.4 system-ui,sans-serif;display:grid;gap:.55rem';
+      banner.querySelector('p').style.cssText = 'margin:.2rem 0 .3rem';
+      var row = banner.lastElementChild; row.style.cssText = 'display:grid;grid-template-columns:1fr 1fr;gap:.5rem';
+      banner.querySelectorAll('button').forEach(function (b) { b.style.margin = '0'; b.style.minHeight = '44px'; });
+    }
+    // En celular el aviso va al inicio de la página, dentro del flujo: no tapa contenido.
+    if (banner.style.position === 'relative') document.body.insertBefore(banner, document.body.firstChild);
+    else document.body.appendChild(banner);
   }
   document.addEventListener('DOMContentLoaded', function () {
     var consent = localStorage.getItem(storageKey);
