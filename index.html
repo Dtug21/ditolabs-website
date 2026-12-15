@@ -66,7 +66,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="preload" as="image" href="img/web/notas-turno.webp">
-  <link rel="stylesheet" href="/css/site-v2.css?v=20261215f">
+  <link rel="stylesheet" href="/css/site-v2.css?v=20261215g">
 </head>
 <body>
 <a class="skip" href="#main">Saltar al contenido</a>
@@ -87,7 +87,7 @@
       <div class="hero-copy">
         <p class="eyebrow"><span class="pulse"></span>NexEvo · disponible en Google Play</p>
         <h1>Menos tiempo escribiendo.<br><span>Más tiempo cuidando.</span></h1>
-        <p class="lead">NexEvo convierte las notas que dictas durante el turno en un borrador de evolución de enfermería. Tú lo revisas, lo corriges y lo validas.</p>
+        <p class="lead">NexEvo convierte las notas que dictas o escribes durante el turno en un borrador de evolución de enfermería. Tú lo revisas, lo corriges y lo validas.</p>
         <div class="cta-row">
           <a class="btn" data-track="hero_play" href="https://play.google.com/store/apps/details?id=com.ditolabs.nexevo&amp;hl=es_CL">Descargar en Google Play</a>
           <a class="btn btn-ghost" href="#demo">Probar la demo →</a>
@@ -115,13 +115,22 @@
   <section class="section problem" id="problema">
     <div class="wrap">
       <h2 class="reveal">El turno no se detiene para que alguien escriba.</h2>
+      <figure class="shift-story reveal">
+        <blockquote>En medicina interna atendía a 10 u 11 pacientes por turno. De las 12 horas, dedicaba entre 3 y 4 a escribir evoluciones.</blockquote>
+        <figcaption><a href="#fundador">Diego Ulloa González</a> · Experiencia personal del fundador</figcaption>
+      </figure>
       <div class="problem-grid">
         <article class="reveal"><span class="num">01</span><h3>Notas dispersas</h3><p>Signos vitales, cambios y pendientes se anotan en papel, en el bolsillo o de memoria, paciente por paciente.</p></article>
         <article class="reveal"><span class="num">02</span><h3>Todo al final</h3><p>La evolución se redacta cuando el turno termina, con cansancio y contra el reloj.</p></article>
         <article class="reveal"><span class="num">03</span><h3>Lo mismo, varias veces</h3><p>La misma información se reescribe para la evolución, la entrega de turno y el resumen.</p></article>
-        <article class="reveal"><span class="num">04</span><h3>Registros dispares</h3><p>En Chile no hay un formato nacional de evolución de enfermería: cada institución define el suyo. Con poco tiempo, muchos registros quedan breves y algo importante puede no quedar escrito.</p></article>
+        <article class="reveal"><span class="num">04</span><h3>Formatos distintos</h3><p>Cuando cambia la plantilla del servicio, también cambia la forma de organizar la información del turno.</p></article>
       </div>
-      <p class="note-line reveal">Esto lo describimos desde la experiencia de turno del fundador; la ausencia de un formato nacional surge de nuestra revisión de la normativa chilena. Medir cuánto tiempo toma realmente es parte de nuestra próxima etapa.</p>
+      <aside class="chile-data reveal" aria-label="Enfermería en Chile">
+        <div><strong>94.260</strong> títulos de enfermería inscritos en Chile</div>
+        <div><p>Partimos con quienes trabajan en hospitalización y preparan la evolución y la entrega de turno. El registro nacional abarca todas las áreas de enfermería. Aún debemos estimar cuántos profesionales trabajan en este segmento.</p>
+          <a href="https://www.superdesalud.gob.cl/app/uploads/2025/11/boletin-n3-2025-rnpi-enero-septiembre-2025.pdf#page=1">Superintendencia de Salud · RNPI, septiembre de 2025 ↗</a>
+        </div>
+      </aside>
     </div>
   </section>
 
@@ -174,14 +183,14 @@
     <div class="wrap chile-grid">
       <div>
         <p class="kicker">Lo que queremos comprobar en Chile</p>
-        <h2 class="reveal">La app ya existe. Ahora toca medir si sirve.</h2>
+        <h2 class="reveal">¿Cuánto tiempo toma preparar una evolución con NexEvo?</h2>
         <p class="reveal">NexEvo está disponible en Android, gratis y sin límite de evoluciones. <b>Todavía no comenzamos la validación con profesionales de enfermería.</b> Este es nuestro plan para hacerlo.</p>
-        <p class="why reveal"><b>Por qué empezar en Chile:</b> el fundador conoce el turno chileno desde adentro, la app ya está publicada aquí y no existe un formato nacional de evolución de enfermería: cada institución define el suyo.</p>
+        <p class="why reveal">Empezamos en Chile para comparar los flujos de trabajo de distintos servicios de hospitalización y adaptar las plantillas a sus necesidades.</p>
       </div>
       <ol class="plan reveal">
-        <li><b>50 entrevistas</b>Con enfermeras y enfermeros de distintos servicios, para entender cómo documentan su turno.</li>
+        <li><b>50 entrevistas previstas</b>Queremos conocer cómo documentan su turno los profesionales de enfermería, qué dificultades encuentran al probar la app y si pagarían por usarla.</li>
         <li><b>Medir el tiempo</b>Con casos ficticios equivalentes: desde la primera nota hasta el registro revisado, con y sin NexEvo, incluidas las correcciones.</li>
-        <li><b>Meta: al menos 50 % menos tiempo</b>Es una meta, no un resultado: aún no lo hemos medido. Un ahorro que empeore la fidelidad del registro no cuenta como éxito.</li>
+        <li><b>Meta: reducir al menos un 50 % el tiempo por evolución</b>Aún no hemos medido el ahorro. También compararemos omisiones y datos añadidos sin respaldo en las notas.</li>
         <li><b>Pruebas con servicios</b>Explorar pruebas con servicios interesados y compartir con ellos lo aprendido, de forma agregada.</li>
       </ol>
     </div>
@@ -204,6 +213,14 @@
         <ol class="chain"><li>Notas por cama y hora</li><li>Formato de enfermería</li><li>Vista previa del texto que sale</li><li>Borrador que tú revisas</li></ol>
         <p>Frente a una plantilla en blanco o a un asistente de uso general, NexEvo reúne estos pasos en una app hecha para la documentación de enfermería.</p>
       </div>
+      <section class="engineering reveal" aria-labelledby="tech-title">
+        <h3 id="tech-title">Tecnología desarrollada en Chile</h3>
+        <div>
+          <p><strong>138 casos de prueba</strong>Usamos ejemplos ficticios para evaluar cómo detecta el filtro los identificadores en el teléfono. El filtro puede fallar. Revisa siempre el texto antes de enviarlo.</p>
+          <p><strong>Conexión con la IA</strong>Un servidor de Dito Labs conecta la app con el proveedor de IA. Esto permite adaptar la conexión si cambia el proveedor.</p>
+          <p><strong>Exportación HL7 FHIR R4</strong>NexEvo puede generar un archivo estructurado con el resumen del turno. La conexión directa con las fichas de los hospitales es un paso futuro.</p>
+        </div>
+      </section>
     </div>
   </section>
 
@@ -232,15 +249,15 @@
       <dl class="founder-card">
         <div><dt>Formación</dt><dd>Enfermero Universitario, Universidad Andrés Bello</dd></div>
         <div><dt>Experiencia clínica</dt><dd>5 años</dd></div>
-        <div><dt>Rol en Dito Labs</dt><dd>Fundador. Diseña y desarrolla NexEvo</dd></div>
+        <div><dt>Rol en Dito Labs</dt><dd>Fundador único. Diseña y desarrolla NexEvo</dd></div>
         <div><dt>Empresa</dt><dd>Dito Labs SpA · Santiago · 2026</dd></div>
       </dl></div>
       <div class="reveal">
         <p class="kicker">Quién está detrás</p>
-        <h2>Un enfermero que construye la herramienta que necesitaba.</h2>
-        <p>Dito Labs SpA nace en 2026 en Santiago de Chile. La fundó Diego Ulloa González, Enfermero Universitario de la Universidad Andrés Bello, con cinco años de experiencia clínica, la mayor parte en servicios de medicina.</p>
-        <p>Diego diseña y desarrolla NexEvo él mismo, a partir de lo que vio en el turno: la documentación es importante, pero compite con el tiempo junto al paciente.</p>
-        <div class="caps reveal"><div><h3>Lo que ya hizo</h3><p>Constituyó Dito Labs SpA, diseñó y programó NexEvo y la publicó en Google Play.</p></div><div><h3>Lo que busca fortalecer</h3><p>Venta a instituciones, revisión técnica y legal independiente y medición con usuarios.</p></div></div>
+        <h2>Construí la herramienta que necesitaba en mis turnos.</h2>
+        <p>Soy Diego Ulloa González, enfermero de la Universidad Andrés Bello. En mis cinco años de experiencia clínica, especialmente en medicina interna, vi cómo se acumulaban las notas que tenía que ordenar al cerrar el turno.</p>
+        <p>En 2026 fundé Dito Labs SpA en Santiago de Chile. Diseñé y desarrollé NexEvo para convertir esas notas en un borrador que cada profesional pueda revisar y corregir.</p>
+        <div class="caps reveal"><div><h3>Lo que ya hice</h3><p>Publiqué NexEvo en Google Play con formatos de enfermería y vista previa del texto que se envía.</p></div><div><h3>Mi próximo desafío</h3><p>Medir su utilidad con profesionales de enfermería y buscar apoyo para la revisión técnica y la venta institucional.</p></div></div>
         <p class="links"><a href="https://www.linkedin.com/in/diegoulloagonzalez">LinkedIn</a> · <a href="mailto:contacto@ditolabs.tech">contacto@ditolabs.tech</a></p>
       </div>
     </div>
@@ -254,7 +271,7 @@
         <div class="col reveal"><h3><span class="tag tag-done">Logrado</span></h3>
           <ul><li>Dito Labs SpA constituida en 2026, Santiago.</li><li>NexEvo publicada en Google Play (Android).</li><li>Formatos SOAPIE, por sistemas, narrativa, plantilla propia y SBAR.</li><li><a href="https://play.google.com/store/apps/details?id=com.ditolabs.nexevo&amp;hl=es_CL">Ver NexEvo en Google Play</a></li></ul></div>
         <div class="col reveal"><h3><span class="tag tag-hyp">Hipótesis, sin medir</span></h3>
-          <ul><li>Meta declarada: reducir al menos a la mitad el tiempo de cada evolución. Todavía no está medido.</li><li>Queremos evaluar si el borrador ayuda a mantener la continuidad del registro.</li><li>Quien prueba NexEvo vuelve a usarla en turnos siguientes.</li></ul></div>
+          <ul><li>Meta declarada: reducir al menos a la mitad el tiempo por evolución. Todavía no está medido.</li><li>Queremos evaluar si el borrador ayuda a mantener la continuidad del registro.</li><li>Queremos observar si quienes prueben NexEvo vuelven a usarla en otros turnos.</li></ul></div>
         <div class="col reveal"><h3><span class="tag tag-goal">Próximos objetivos</span></h3>
           <ul><li>Medir el tiempo por evolución con y sin NexEvo.</li><li>Entrevistas con enfermeras y enfermeros de distintos servicios.</li><li>Versión iOS, según lo que muestren las entrevistas.</li><li>Pruebas con servicios de salud interesados.</li></ul></div>
       </div>
@@ -265,16 +282,16 @@
   <section class="section vision" id="crecimiento">
     <div class="wrap">
       <p class="kicker">Cómo pensamos crecer</p>
-      <h2 class="reveal">Empezamos por la enfermera en su turno. Seguimos con las instituciones y la región.</h2>
+      <h2 class="reveal">Primero, profesionales de enfermería en Chile. Después, instituciones y otros mercados.</h2>
       <p class="goal reveal"><b>Nuestro objetivo en Chile:</b> registros de enfermería más completos y ordenados, que faciliten el seguimiento de cada paciente entre turnos y dejen constancia clara del cuidado entregado por el equipo.</p>
       <ol class="stages reveal">
-        <li><span class="tag tag-done">Hoy</span><b>Profesionales en Chile</b><p>Segmento inicial: enfermeras y enfermeros que trabajan en unidades de pacientes hospitalizados y redactan evolución y entrega al cierre del turno.</p><p class="cond">Canales que queremos probar: contacto directo con colegas, comunidades profesionales y espacios de formación.</p><p class="cond">Para avanzar: uso repetido y tiempo medido.</p></li>
-        <li><span class="tag tag-goal">Siguiente</span><b>Servicios e instituciones</b><p>Quien usa NexEvo es el profesional; quien podría financiarla es la institución. Los formatos se ajustan al documento local de cada servicio.</p><p class="cond">Para avanzar: un servicio interesado en una prueba.</p></li>
-        <li><span class="tag tag-goal">Después</span><b>Latinoamérica</b><p>Elegir un segundo país por parecido en cómo se documenta, acceso a instituciones y costo de adaptación.</p><p class="cond">Explorar también la integración con fichas electrónicas (HL7 FHIR).</p></li>
+        <li><span class="tag tag-done">Hoy</span><b>Profesionales en Chile</b><p>NexEvo está disponible para Android. Queremos llegar a profesionales de hospitalización mediante colegas, comunidades de enfermería y espacios de formación.</p><p class="cond">Para avanzar queremos medir el uso repetido y el tiempo por evolución.</p></li>
+        <li><span class="tag tag-goal">Siguiente</span><b>Servicios e instituciones</b><p>Buscaremos un servicio interesado en probar las plantillas configurables y evaluar el soporte necesario.</p><p class="cond">Con el equipo de informática estudiaríamos la integración con la ficha electrónica mediante HL7 FHIR.</p></li>
+        <li><span class="tag tag-goal">Después</span><b>Latinoamérica</b><p>Perú, Colombia y México son mercados posibles. Antes de elegir, compararíamos prácticas de registro, requisitos locales y costos de adaptación.</p></li>
       </ol>
       <div class="biz reveal">
         <h3>Hipótesis de negocio</h3>
-        <p>Hoy NexEvo es gratis y sin límite de evoluciones, y no hay precios definidos. Para que sea sostenible necesitamos medir cuánto cuesta cada borrador revisado (servicio de IA, reintentos y soporte) y cuánto cuesta incorporar un servicio nuevo, y compararlo con lo que una institución estaría dispuesta a financiar. La misma app y los formatos configurables permiten replicarla en otros servicios sin desarrollarla de nuevo.</p>
+        <p>Hoy NexEvo es gratis y sin límite de evoluciones. Primero queremos evaluar si los profesionales pagarían una suscripción individual. Más adelante exploraríamos licencias para instituciones. Para evaluar la viabilidad de ambas opciones mediremos los costos de procesamiento, reintentos, soporte e incorporación de cada servicio.</p>
       </div>
       <div class="farma reveal"><span class="tag tag-goal">En desarrollo</span> <b>FarmaCheck</b> · herramienta de consulta sobre medicamentos pensada para el trabajo de enfermería. Aún no está disponible.</div>
     </div>
